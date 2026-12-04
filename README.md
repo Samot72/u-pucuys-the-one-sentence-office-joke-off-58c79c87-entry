@@ -11,7 +11,7 @@ sentence, to `/output/entry.txt`.
 
 > I reported the office printer as haunted, and now the exorcism is a line item in next quarter's budget.
 
-101 characters, one sentence, original. The setup is a relatable office
+103 characters, one sentence, original. The setup is a relatable office
 plague (the broken printer); the turn is that the company treats a
 haunting as a budgetable expense — bureaucracy absorbing the supernatural.
 
